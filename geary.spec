@@ -6,14 +6,14 @@
 #global __provides_exclude_from %{_libdir}/%{name}/.*\\.so
 
 Name:		geary
-Version:	46.0
-Release:	13
+Version:	51.0
+Release:	1
 Summary:	A lightweight email program designed around conversations
-License:	LGPLv2+
+License:	LGPL-2.1-or-later
 Group:		Networking/Mail
 URL:		https://wiki.gnome.org/Apps/Geary
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
-Patch0:		fix-libunwind-missing-symbol.patch
+#Patch0:		fix-libunwind-missing-symbol.patch
 Patch1:		geary-44.1-sqlite-disable_shared_cache.patch
 
 BuildRequires:	cmake
@@ -28,7 +28,7 @@ BuildRequires:	xml2po
 BuildRequires:  pkgconfig(appstream-glib)
 BuildRequires:  pkgconfig(enchant-2)
 BuildRequires:  pkgconfig(folks)
-BuildRequires:	pkgconfig(gcr-3)
+BuildRequires:	pkgconfig(gcr-4)
 BuildRequires:  pkgconfig(gspell-1)
 BuildRequires:	pkgconfig(gee-0.8)
 BuildRequires:	pkgconfig(gmime-2.6)
@@ -43,13 +43,13 @@ BuildRequires:  pkgconfig(libhandy-1)
 BuildRequires:	pkgconfig(libnotify)
 BuildRequires:	pkgconfig(libsecret-1)
 BuildRequires:	pkgconfig(libsoup-3.0)
-BuildRequires:  pkgconfig(libunwind-llvm)
+BuildRequires:  pkgconfig(libunwind)
 BuildRequires:	libstemmer-devel
 BuildRequires:	pkgconfig(sqlite3)
 BuildRequires:	pkgconfig(vapigen)
 BuildRequires:	pkgconfig(webkit2gtk-4.1)
 BuildRequires:	pkgconfig(webkit2gtk-web-extension-4.1)
-BuildRequires:  pkgconfig(libpeas-1.0)
+BuildRequires:  pkgconfig(libpeas-2)
 BuildRequires:	pkgconfig(gsound)
 BuildRequires:  libytnef-devel
 BuildRequires:  typelib(GMime)
