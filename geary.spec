@@ -73,7 +73,7 @@ features in a modular way.
 
 %build
 export CC="clang -Wno-int-conversion -Wno-incompatible-function-pointer-types"
-%meson -Dprofile=release -Dtnef=disabled -Dc_args=-I/usr/include/libstemmer
+%meson -Dprofile=release -Dtnef=disabled -Dlibunwind=disabled -Dc_args=-I/usr/include/libstemmer
 %meson_build
 
 %install
