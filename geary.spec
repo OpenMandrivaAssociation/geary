@@ -89,7 +89,7 @@ export CC="clang -Wno-int-conversion -Wno-incompatible-function-pointer-types"
 %{_datadir}/glib-2.0/schemas/org.gnome.Geary.gschema.xml
 %{_datadir}/icons/hicolor/*/apps/org.gnome.Geary*
 %{_datadir}/icons/hicolor/*/actions/*.*
-%{_datadir}/metainfo/org.gnome.Geary.appdata.xml
+%{_datadir}/metainfo/org.gnome.Geary.metainfo.xml
 %{_libdir}/%{name}/
 #{_libdir}/libgeary-client.so
 %{_datadir}/dbus-1/services/org.gnome.Geary.service
